@@ -1,0 +1,15 @@
+{
+  "theme": "auto",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.claude/task-cost.py"
+          }
+        ]
+      }
+    ]
+  }
+}
